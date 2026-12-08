@@ -1,0 +1,11 @@
+{
+  "name": "master-jun-next",
+  "private": true,
+  "dependencies": {
+    "iztro": "2.6.5",
+    "lunar-typescript": "1.8.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
